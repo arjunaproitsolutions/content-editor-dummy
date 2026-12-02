@@ -1,0 +1,19 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Single-page app: every path serves index.html.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Staging = the content-edits branch: build in the Content Editor widget and i18n key markers.
+# Production (main) doesn't set these, so that code is not in the production build.
+[context.content-edits.environment]
+  VITE_CONTENT_EDITOR = "true"
+  VITE_CONTENT_EDITOR_SERVER = "https://editor.example.com"   # set to your editor server's URL
+  VITE_CONTENT_EDITOR_PROJECT = "demo"
+
+# Staging password: set STAGING_PASSWORD in Netlify > Site configuration > Environment variables
+# (scope: Functions). Checked by netlify/edge-functions/staging-password.js.

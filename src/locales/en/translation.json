@@ -1,0 +1,19 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About us"
+  },
+  "home": {
+    "title": "Welcome to Sunrise Bakery",
+    "intro": "Fresh bread baked every morning since 1987.",
+    "sourdough": "Our <1>sourdough</1> sells out by noon.",
+    "greeting": "Hello {{name}}, welcome back!"
+  },
+  "about": {
+    "title": "About us",
+    "body": "We are a family business in the heart of town."
+  },
+  "footer": {
+    "address": "12 Market Street, Springfield"
+  }
+}

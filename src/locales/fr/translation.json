@@ -1,0 +1,19 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos"
+  },
+  "home": {
+    "title": "Bienvenue à la boulangerie Sunrise",
+    "intro": "Du pain frais cuit chaque matin depuis 1987.",
+    "sourdough": "Notre <1>pain au levain</1> est épuisé avant midi.",
+    "greeting": "Bonjour {{name}}, bon retour !"
+  },
+  "about": {
+    "title": "À propos",
+    "body": "Nous sommes une entreprise familiale au cœur de la ville."
+  },
+  "footer": {
+    "address": "12 Market Street, Springfield"
+  }
+}
