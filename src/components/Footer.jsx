@@ -6,7 +6,7 @@ export default function Footer() {
     <footer>
       <p>{t('footer.address')}</p>
       {/* Hard-coded text (not in the translation files): found by text search. */}
-      <p>Open Monday to Saturday</p>
+      <p>Open Monday to Sunday</p>
     </footer>
   );
 }

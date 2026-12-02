@@ -11,7 +11,7 @@ export default function Home() {
       </p>
       <p>{t('home.greeting', { name: 'Ann' })}</p>
       {/* Hard-coded, and the same sentence is on the About page: decided by page. */}
-      <p className="cta">Call us today for custom cakes.</p>
+      <p className="cta">Call us today for birthday cakes.</p>
     </main>
   );
 }
