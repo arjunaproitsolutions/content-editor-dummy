@@ -10,7 +10,7 @@
     "greeting": "Hello {{name}}, welcome back!"
   },
   "about": {
-    "title": "Our story",
+    "title": "story",
     "body": "We are a family business in the heart of town."
   },
   "footer": {
