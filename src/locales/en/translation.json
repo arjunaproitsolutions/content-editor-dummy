@@ -5,12 +5,12 @@
   },
   "home": {
     "title": "Welcome to Sunrise Bakery & Café",
-    "intro": "Fresh bread baked every morning since 1987.",
+    "intro": "Fresh bread baked every morning since 2001.",
     "sourdough": "Our <1>sourdough</1> sells out by 11am.",
     "greeting": "Hello {{name}}, welcome back!"
   },
   "about": {
-    "title": "Our story",
+    "title": "story",
     "body": "We are a family business in the heart of town."
   },
   "footer": {
