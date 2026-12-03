@@ -12,7 +12,7 @@
 # Production (main) doesn't set these, so that code is not in the production build.
 [context.content-edits.environment]
   VITE_CONTENT_EDITOR = "true"
-  VITE_CONTENT_EDITOR_SERVER = "https://editor.example.com"   # set to your editor server's URL
+  VITE_CONTENT_EDITOR_SERVER = "https://content-editor.aproitsolutions.in"
   VITE_CONTENT_EDITOR_PROJECT = "demo"
 
 # Staging password: set STAGING_PASSWORD in Netlify > Site configuration > Environment variables
